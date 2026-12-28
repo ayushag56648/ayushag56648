@@ -18,7 +18,7 @@ Security-focused CS undergrad at SRM Institute of Science and Technology — bui
 <tr>
 <td width="50%" valign="top">
 🎓 B.Tech CSE — Cybersecurity<br/>
-📍 Chennai / Kuwait<br/>
+📍 Chennai<br/>
 🎯 Graduating 2028
 </td>
 <td width="50%" valign="top">
